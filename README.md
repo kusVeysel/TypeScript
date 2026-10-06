@@ -23,7 +23,7 @@ TypeScript öğrenirken temel ve orta düzey TypeScript yapılarını pratik ola
 
 ## 🛠️ Teknolojiler
 
-React · TypeScript · Vite · HTML · CSS · JavaScript
+React · TypeScript · Vite  · JavaScript
 
 
 ## 🚀 Kurulum
